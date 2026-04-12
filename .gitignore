@@ -1,0 +1,22 @@
+# Root level ignores
+*.log
+*.tmp
+.env
+.env.local
+
+# Editor/IDE
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Build artifacts
+build/
+temp/

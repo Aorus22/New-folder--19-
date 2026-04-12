@@ -1,0 +1,72 @@
+.title-bar {
+  display: flex;
+  align-items: center;
+  height: 32px;
+  background: #1e1e1e;
+  color: #cccccc;
+  user-select: none;
+  -webkit-user-select: none;
+  flex-shrink: 0;
+  border-bottom: 1px solid #333333;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.title-bar-drag-area {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  padding-left: 12px;
+  cursor: default;
+}
+
+.title-bar-drag-area:active {
+  cursor: default;
+}
+
+.title-bar-text {
+  font-size: 12px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.title-bar-controls {
+  display: flex;
+  height: 100%;
+  -webkit-app-region: no-drag;
+}
+
+.control-btn {
+  width: 46px;
+  height: 32px;
+  border: none;
+  background: transparent;
+  color: #cccccc;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.15s ease;
+  padding: 0;
+  -webkit-app-region: no-drag;
+}
+
+.control-btn:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.control-btn:active {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+.close-btn:hover {
+  background-color: #e81123;
+  color: white;
+}
+
+.close-btn:active {
+  background-color: #c50b1a;
+}

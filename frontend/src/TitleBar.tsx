@@ -59,16 +59,12 @@ function TitleBar() {
     }
 
     const handleMaximize = () => {
-      console.log('Maximize button clicked')
       if (window.pywebview?.api) {
-        console.log('API available, calling maximize_window')
         window.pywebview.api.maximize_window()
         // Toggle local state after a short delay
         setTimeout(() => {
           setIsMaximized(prev => !prev)
         }, 50)
-      } else {
-        console.log('API not available')
       }
     }
 

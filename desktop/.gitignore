@@ -19,3 +19,4 @@ uv.lock
 
 # Build output
 *.exe.manifest
+.venv_linux

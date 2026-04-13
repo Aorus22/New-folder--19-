@@ -27,7 +27,9 @@ echo PyInstaller installed!
 echo.
 
 echo [3/3] Building EXE...
-pyinstaller --onefile --noconsole --name="desktop-app" --clean main.py
+cd "%~dp0"
+set FRONTEND_PATH=%~dp0..\frontend\dist
+uv run pyinstaller --onefile --noconsole --name="desktop-app" --clean --add-data "%FRONTEND_PATH%;frontend/dist" main.py
 if errorlevel 1 (
     echo ERROR: EXE build failed!
     pause
